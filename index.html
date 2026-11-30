@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Azza Azzahra</title>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Great+Vibes&family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <div class="nav-wrap">
+    <nav class="pill-nav">
+      <button type="button" class="menu-toggle" id="menuBtn">☰</button>
+      <ul class="nav-links" id="navList">
+        <li><a href="#hero" class="active" data-i18n="n_home">Beranda</a></li>
+        <li><a href="#about" data-i18n="n_about">Tentang Saya</a></li>
+        <li><a href="#skills" data-i18n="n_skills">Keahlian</a></li>
+        <li><a href="#folders" data-i18n="n_folder">Proyek &amp; Sertifikat</a></li>
+        <li><a href="#projects" data-i18n="n_proj">Proyek</a></li>
+        <li><a href="#certified" data-i18n="n_cert">Sertifikat</a></li>
+        <li><a href="#contact" data-i18n="n_cont">Kontak</a></li>
+      </ul>
+      <button type="button" class="ctrl-btn" id="langBtn">🌐 ID</button>
+      <button type="button" class="ctrl-btn" id="themeBtn">🌙 Gelap</button>
+    </nav>
+  </div>
+
+  <!-- 1. HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-box">
+      <span class="hero-year">2026</span>
+      <h1 class="hero-word" data-i18n="hero_w">PORTOFOLIO</h1>
+      <span class="hero-sign">Azza Azzahra</span>
+      <div class="hero-img-wrap">
+        <img id="heroImg" src="1791357696618.png" alt="Foto Hero" />
+      </div>
+    </div>
+    <div class="strip">
+      <span><b>✻</b><span data-i18n="s1">Pengembangan Web</span></span>
+      <span><b>✻</b><span data-i18n="s2">Desain UI/UX &amp; Grafis</span></span>
+      <span><b>✻</b><span data-i18n="s3">Konten Kreatif &amp; Digital</span></span>
+    </div>
+  </section>
+
+  <!-- 2. ABOUT ME -->
+  <section id="about" class="about">
+    <div class="container about-grid">
+      <div class="blob">
+        <img id="aboutImg" src="1791357696618.png"  alt="Foto Profil" />
+        <span class="tag-pill tag-y" data-i18n="b1">Peminat Teknologi</span>
+        <span class="tag-pill tag-p" data-i18n="b2">Konten Kreatif &amp; Digital</span>
+      </div>
+      <div>
+        <span class="hello-pill" data-i18n="hi">Halo perkenalkan!</span>
+        <div class="name-row">
+          <h2 class="sec-title">Azza Azzahra</h2>
+          <a href="CV-Azza-Azzahra.pdf" download="CV-Azza-Azzahra.pdf" class="cv-btn" data-i18n="dl_cv">📄 Download CV</a>
+        </div>
+
+        <p class="bio" data-i18n="bio">
+          Halo! Saya Azza Azzahra, Siswa dengan ketertarikan tinggi pada teknologi, desain, dan kreativitas. Terbiasa menggabungkan logika pemrograman dengan estetika visual untuk menciptakan website dan konten digital yang rapi, fungsional, serta mudah digunakan.
+        </p>
+        <div class="connect-lbl">👉 <span data-i18n="conn">MARI TERHUBUNG !!</span></div>
+        <div class="cards-4">
+          <a href="mailto:zahrarpl2skarisa@gmail.com" target="_blank" class="p-card">
+            <div class="p-top"><span>✉️</span><span>↗</span></div>
+            <div><small data-i18n="c_mail">Surel / Gmail</small><span>zahrarpl2skarisa@gmail.com</span></div>
+          </a>
+          <a href="https://linkedin.com/in/azza-azzahra-al-afwan-a10aba450" target="_blank" class="p-card">
+            <div class="p-top"><span>in</span><span>↗</span></div>
+            <div><small>LinkedIn</small><span>linkedin.com/in/azza-azzahra-al-afwan-a10aba450</span></div>
+          </a>
+          <a href="https://instagram.com/_ilovzea" target="_blank" class="p-card">
+            <div class="p-top"><span>📷</span><span>↗</span></div>
+            <div><small>Instagram</small><span>@_ilovzea</span></div>
+          </a>
+          <a href="https://wa.me/6285852903180" target="_blank" class="p-card">
+            <div class="p-top"><span>💬</span><span>↗</span></div>
+            <div><small>WhatsApp</small><span>+62 858-5290-3180</span></div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="strip">
+      <span><b>✻</b><span data-i18n="s1">Pengembangan Web</span></span>
+      <span><b>✻</b><span data-i18n="s2">Desain UI/UX &amp; Grafis</span></span>
+      <span><b>✻</b><span data-i18n="s3">Konten Kreatif &amp; Digital</span></span>
+    </div>
+  </section>
+
+  <!-- 3. TECH SKILLS -->
+  <section id="skills" class="skills">
+    <div class="container center">
+      <h2 class="sec-title" data-i18n="sk_t">Keahlian Teknologi.</h2>
+      <p class="sec-sub" data-i18n="sk_s">Bahasa pemrograman dan aplikasi yang saya gunakan. Tekan salah satu untuk melihat penjelasan.</p>
+    </div>
+    <div class="marquee-box"><div class="track go-left" id="rowTop"></div></div>
+    <div class="marquee-box"><div class="track go-right" id="rowBot"></div></div>
+  </section>
+
+  <!-- 4. MY PROJECT & CERTIFIED FOLDERS (5 & 4 FOTO) -->
+  <section id="folders" class="folders">
+    <div class="container">
+      <h2 class="sec-title center" data-i18n="fd_t">Proyek &amp; Sertifikat Saya</h2>
+      <p class="sec-sub center" data-i18n="fd_s">Klik folder untuk mengeluarkan isi foto, lalu klik fotonya agar keluar sedikit.</p>
+      <div class="folders-row">
+        <div class="folder" id="fProj">
+          <div class="f-tab"></div><div class="f-back"></div>
+          <div class="f-photos" id="fp1"></div>
+          <div class="f-front">
+            <div><b>5</b><span data-i18n="f_p">Proyek</span></div>
+            <span class="f-dots">•••</span>
+          </div>
+        </div>
+        <div class="folder" id="fCert">
+          <div class="f-tab"></div><div class="f-back"></div>
+          <div class="f-photos" id="fp2"></div>
+          <div class="f-front">
+            <div><b>4</b><span data-i18n="f_c">Sertifikat</span></div>
+            <span class="f-dots">•••</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. PROJECT (5 GESER SAMPING) -->
+  <section id="projects" class="car-sec">
+    <div class="container">
+      <div class="row-head">
+        <div>
+          <h2 class="sec-title" data-i18n="pr_t">Proyek</h2>
+          <p class="sec-sub" data-i18n="pr_s">Geser ke samping untuk melihat 5 karya proyek, klik untuk detail.</p>
+        </div>
+        <div>
+          <button type="button" class="arr-btn" onclick="slide('projList', -340)">←</button>
+          <button type="button" class="arr-btn" onclick="slide('projList', 340)">→</button>
+        </div>
+      </div>
+      <div class="h-scroll" id="projList"></div>
+    </div>
+  </section>
+
+  <!-- 6. CERTIFIED (4 GESER SAMPING) -->
+  <section id="certified" class="car-sec">
+    <div class="container">
+      <div class="row-head">
+        <div>
+          <h2 class="sec-title" data-i18n="ce_t">Sertifikat</h2>
+          <p class="sec-sub" data-i18n="ce_s">Geser ke kiri untuk melihat foto sertifikat berikutnya dari kanan.</p>
+        </div>
+        <div>
+          <button type="button" class="arr-btn" onclick="slide('certList', -400)">←</button>
+          <button type="button" class="arr-btn" onclick="slide('certList', 400)">→</button>
+        </div>
+      </div>
+      <div class="h-scroll" id="certList"></div>
+    </div>
+  </section>
+
+  <!-- 7. HUBUNGI SAYA, SOSIAL MEDIA & KOMENTAR -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="sec-title center" data-i18n="ct_t">Hubungi Saya</h2>
+      <div class="c-grid">
+        <div class="stack">
+          <div class="panel">
+            <h3 data-i18n="fm_t">Hubungi</h3>
+            <p class="sub" data-i18n="fm_s">Ada yang mau didiskusikan? Langsung kirim pesan aja ya!</p>
+            <form class="form" id="msgForm">
+              <input type="text" class="inp" id="mName" data-i18n-ph="ph_n" placeholder="Nama Anda" required />
+              <input type="email" class="inp" id="mEmail" data-i18n-ph="ph_e" placeholder="Email Anda" required />
+              <textarea rows="3" class="inp" data-i18n-ph="ph_m" placeholder="Pesan Anda" required></textarea>
+              <button type="submit" class="submit-btn" data-i18n="b_msg">✈️ Kirim Pesan</button>
+            </form>
+          </div>
+          <div class="panel">
+            <h3 data-i18n="find_t">Temukan Saya</h3>
+            <a href="https://linkedin.com" target="_blank" class="soc-item"><span class="soc-ico">in</span><div><strong>LinkedIn</strong><small data-i18n="s_conn">Mari Terhubung</small></div><span>↗</span></a>
+            <a href="https://instagram.com" target="_blank" class="soc-item"><span class="soc-ico">IG</span><div><strong>Instagram</strong><small>@azza.azzahra</small></div><span>↗</span></a>
+            <a href="https://github.com" target="_blank" class="soc-item"><span class="soc-ico">GH</span><div><strong>GitHub</strong><small>@azza-project</small></div><span>↗</span></a>
+            <a href="https://tiktok.com" target="_blank" class="soc-item"><span class="soc-ico">TT</span><div><strong>TikTok</strong><small>@azza.creative</small></div><span>↗</span></a>
+          </div>
+        </div>
+
+        <div class="stack">
+          <div class="panel">
+            <h3 data-i18n="wc_t">🗨️ Tulis Komentar</h3>
+            <form class="form" id="comForm">
+              <label class="lbl" data-i18n="l_n">Nama</label>
+              <input type="text" class="inp" id="cAuthor" data-i18n-ph="ph_cn" placeholder="Masukkan nama kamu..." required />
+              <label class="lbl" data-i18n="l_c">Komentar</label>
+              <textarea rows="3" class="inp" id="cBody" data-i18n-ph="ph_cc" placeholder="Tulis komentar kamu di sini..." required></textarea>
+              <label class="lbl" data-i18n="l_a">Foto Profil (Opsional)</label>
+              <input type="file" class="inp" id="cFile" accept="image/*" />
+              <button type="submit" class="submit-btn" data-i18n="b_com">✈️ Kirim Komentar</button>
+            </form>
+          </div>
+          <div class="panel">
+            <h3>🗨️ <span data-i18n="cl_t">Komentar</span> (<span id="cCount">0</span>)</h3>
+            <div class="feed" id="cFeed"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container f-inner">
+      <div>
+        <strong style="color: var(--title); font-size: 1.15rem;">Azza Azzahra</strong>
+        <p style="font-size: 0.82rem; color: var(--muted);" data-i18n="ft_t">Membangun karya web dan desain kreatif dengan penuh dedikasi.</p>
+      </div>
+      <div class="f-links">
+        <a href="#hero" data-i18n="n_home">Beranda</a>
+        <a href="#about" data-i18n="n_about">Tentang Saya</a>
+        <a href="#skills" data-i18n="n_skills">Keahlian</a>
+        <a href="#projects" data-i18n="n_proj">Proyek</a>
+        <a href="#certified" data-i18n="n_cert">Sertifikat</a>
+        <a href="#contact" data-i18n="n_cont">Kontak</a>
+      </div>
+      <small style="color: var(--muted);" data-i18n="ft_r">© 2026 Azza Azzahra. Hak cipta dilindungi.</small>
+    </div>
+  </footer>
+
+  <!-- MODAL PERSEGI -->
+  <div class="modal-bg" id="modal">
+    <div class="modal-sq">
+      <button type="button" class="x-btn" id="xBtn">✕</button>
+      <div class="m-media" id="mMedia"></div>
+      <h3 id="mTitle"></h3>
+      <p id="mDesc"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
