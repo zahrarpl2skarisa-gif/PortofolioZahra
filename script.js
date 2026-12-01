@@ -208,4 +208,4 @@ document.addEventListener("DOMContentLoaded", () => {
   // Mengisi isi Folder Proyek & Sertifikat secara otomatis dari daftar projects & certs di atas
   const fp1 = document.getElementById("fp1");
   const fp2 = document.getElementById("fp2");
-  if (fp1) fp1.innerHTML = projects.map(p => `<img src="${p.img}" ${p.fallback ? `onerror="this.onerror=null;this.src='${p.f
+  if (fp1) fp1.innerHTML = projects.map(p => `<img src="${p.img}" ${p.fallback ? `onerro
