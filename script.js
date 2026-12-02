@@ -3,8 +3,8 @@ document.addEventListener("DOMContentLoaded", () => {
     id: {
       n_home: "Beranda", n_about: "Tentang Saya", n_skills: "Keahlian", n_folder: "Proyek & Sertifikat",
       n_proj: "Proyek", n_cert: "Sertifikat", n_cont: "Kontak", hero_w: "PORTOFOLIO",
-      s1: "Pengembangan Web", s2: "Desain UI/UX & Grafis", s3: "Konten Kreatif & Digital",
-      b1: "Peminat Teknologi", b2: "Konten Kreatif & Digital", hi: "Halo perkenalkan!",
+      s1: "Pengembangan Web", s2: "X-RPL 2", s3: "SMK KRIAN 1",
+      b1: "Peminat Teknologi", b2: "SMK KRIAN 1", hi: "Halo perkenalkan!",
       dl_cv: "📄 Download CV",
       bio: "Halo! Saya Azza Azzahra, Siswa dengan ketertarikan tinggi pada teknologi, desain, dan kreativitas. Terbiasa menggabungkan logika pemrograman dengan estetika visual untuk menciptakan website dan konten digital yang rapi, fungsional, serta mudah digunakan.",
       conn: "MARI TERHUBUNG !!", c_mail: "Surel / Gmail",
@@ -25,8 +25,8 @@ document.addEventListener("DOMContentLoaded", () => {
     en: {
       n_home: "Home", n_about: "About Me", n_skills: "Skills", n_folder: "My Project & Certified",
       n_proj: "Project", n_cert: "Certified", n_cont: "Contact", hero_w: "PORTFOLIO",
-      s1: "Web Development", s2: "UI/UX & Graphic Design", s3: "Creative & Digital Content",
-      b1: "Tech Enthusiast", b2: "Creative & Digital Content", hi: "Hello, let me introduce myself!",
+      s1: "Web Development", s2: "X-RPL 2", s3: "Creative & Digital Content",
+      b1: "Tech Enthusiast", b2: "SMK KRIAN 1", hi: "Hello, let me introduce myself!",
       dl_cv: "📄 Download CV",
       bio: "Hello! I'm Azza Azzahra, A student with a strong passion for technology, design, and creativity. I love blending programming logic with visual aesthetics to craft clean, functional, and user-friendly websites and digital content.",
       conn: "LET'S CONNECT !!", c_mail: "Email / Gmail",
