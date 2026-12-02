@@ -4,7 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
       n_home: "Beranda", n_about: "Tentang Saya", n_skills: "Keahlian", n_folder: "Proyek & Sertifikat",
       n_proj: "Proyek", n_cert: "Sertifikat", n_cont: "Kontak", hero_w: "PORTOFOLIO",
       s1: "Pengembangan Web", s2: "X-RPL 2", s3: "SMK KRIAN 1",
-      b1: "Peminat Teknologi", b2: "SMK KRIAN 1", hi: "Halo perkenalkan!",
+      b1: "X-RPL 2", b2: "SMK KRIAN 1", hi: "Halo perkenalkan!",
       dl_cv: "📄 Download CV",
       bio: "Halo! Saya Azza Azzahra, Siswa dengan ketertarikan tinggi pada teknologi, desain, dan kreativitas. Terbiasa menggabungkan logika pemrograman dengan estetika visual untuk menciptakan website dan konten digital yang rapi, fungsional, serta mudah digunakan.",
       conn: "MARI TERHUBUNG !!", c_mail: "Surel / Gmail",
